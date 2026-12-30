@@ -1,5 +1,15 @@
+
 .env
 **/.env
 .venv/
 __pycache__/
 *.pyc
+*.log
+.streamlit/secrets.toml
+
+# Test files
+combined_test.pdf
+test.pdf
+
+# Generated embeddings
+jupyter_notebook/*.pkl
